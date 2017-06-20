@@ -13,13 +13,13 @@ Recommended use is primitive/simple datatype.
 instanceof compares actual type in prototype chain.
 Recommended use are custom/complex datatype.
 
-`var classA = function () {};`
-`var instance = new classA();`
+`var classA = function () {};   `
+`var instance = new classA();   `
 `* typeof instance; // object`
-`* instance instanceof ClassFirst; //true`
+`* instance instanceof classA; //true`
 `* instance instanceof Object; //true`
 `* instance instanceof Function; //false :)`
-`* classA instanceif Function;// true`
+`* classA instanceif Function; // true`
 
 
 
