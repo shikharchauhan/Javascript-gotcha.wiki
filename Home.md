@@ -15,11 +15,11 @@ Recommended use are custom/complex datatype.
 
 `var classA = function () {};`   
 `var instance = new classA();`   
-`* typeof instance; // object`   
-`* instance instanceof classA; //true`   
-`* instance instanceof Object; //true`   
-`* instance instanceof Function; //false :)`   
-`* classA instanceif Function; // true`   
+* `typeof instance; // object`   
+* `instance instanceof classA; //true`   
+* `instance instanceof Object; //true`   
+* `instance instanceof Function; //false :)`   
+* `classA instanceif Function; // true`   
 
 
 
