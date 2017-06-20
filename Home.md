@@ -26,7 +26,7 @@ Recommended use are custom/complex datatype.
 `var arr = [2,3,4];   `
 * `arr instanceof Array; //true (however it will also give true for Object. so use smartly. moreover it is not safe in multiple frame scenerio);   `
 * `(!!arr.shift) is other good way out.   `
-* `Object.prototype.toString.call(obj) === '[object Array]' // true (would work in all scenarios.)   `
+* `Object.prototype.toString.call(arr) === '[object Array]' // true (would work in all scenarios.)   `
 
 
 
