@@ -27,8 +27,9 @@ Closure Based Patterns
 `return{`
 	`setter:setter,`
 	`getter:getter`
-	`}`
-`};
+	`};
+
+`}
 
 usage
 
