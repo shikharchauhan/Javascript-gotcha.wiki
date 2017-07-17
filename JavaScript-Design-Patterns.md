@@ -28,7 +28,8 @@ Closure Based Patterns
 	`setter:setter,`
 	`getter:getter`
 	`}`
-`};`
+`};
+
 usage
 
 `myObject = new myClass();`
