@@ -25,10 +25,13 @@ var getter = function (){
 };
 
 return{
-		setter:setter,
-		getter:getter
+	setter:setter,
+	getter:getter
 	}
-} usage myObject = new myClass(); console.log(myObject.getter());
+};
+usage
+myObject = new myClass();
+console.log(myObject.getter());
 
 Inheritance with Closure
 
