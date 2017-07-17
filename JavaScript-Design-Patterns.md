@@ -1,0 +1,1 @@
+## Design Patterns are proven re-usable solutions
