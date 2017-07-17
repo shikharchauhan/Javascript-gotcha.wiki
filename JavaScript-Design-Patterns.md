@@ -29,7 +29,7 @@ Closure Based Patterns
 	`getter:getter`
 	`};
 
-`}
+`}`
 
 usage
 
