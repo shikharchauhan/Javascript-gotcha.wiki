@@ -30,7 +30,9 @@ Closure Based Patterns
 	`}`
 `};`
 usage
+
 `myObject = new myClass();`
+
 `console.log(myObject.getter());`
 
 Inheritance with Closure
