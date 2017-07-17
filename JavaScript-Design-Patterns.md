@@ -63,6 +63,7 @@ Two important things to notice here
 2. When it comes to creating static methods (Objects) protoype-based is super easy as anything written in constructor prototype, will be shared by all of its objects and single refrence is passed, which is not easy in closure-based.
 
 **Inheritance with Closure Based Patterns**
+
 `var baseClass = function (name) {`
 
     `return {`
