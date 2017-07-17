@@ -8,16 +8,30 @@
 
 In real world we want our application to be best optimized. Our use case will define the need of pattern type. Nothing is straight forward when it comes to applying design patterns. In this post I will talk about - "Closure vs prototype based patterns", "Module revealing pattern", "Factory", "Singleton", and "Observer". 
 
+Closure Based Patterns
+var myClass = function (){
+    var privateVar = 5;
+	
+	this.publicVar = "public";
+	
+	var setter = function (num){
+		privateVar = num;
+	};
+	
+	var getter = function (){
+		return privateVar;
+	};
+	
+	return{
+			setter:setter,
+			getter:getter
+		}
+}
+usage 
+myObject = new myClass();
+console.log(myObject.getter());
 
-
-
-
-
-
-
-
-
-
+Inheritance with Closure
 
 
 
