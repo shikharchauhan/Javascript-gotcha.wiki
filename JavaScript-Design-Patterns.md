@@ -86,6 +86,12 @@ Two important things to notice here
 	
 `};`
 
+Usage
+
+var shikhar = new baseClass ('shikhar');
+
+var chauhan = new childClass ('chauhan', 34);
+
 
 
 
