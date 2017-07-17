@@ -64,27 +64,27 @@ Two important things to notice here
 
 **Inheritance with Closure Based Patterns**
 
-`var baseClass = function (name) {`
+var baseClass = function (name) {
 
-    `return {`
-        `greet: function () {`
-            `return name + ' says hi!';`
-        `}`
-    `};`
+    return {
+        greet: function () {
+            return name + ' says hi!';
+        }
+    };
 	
-`};`
+};
 
-`var childClass = function (name, age) {`
+var childClass = function (name, age) {
 
-	`var age = age;`
+	var age = age;
 	
-    `var parent = baseClass(name);`
+    var parent = baseClass(name);
 	
-    `return {`
-        `greet: parent.greet`
-    `}`
+    return {
+        greet: parent.greet
+    }
 	
-`};`
+};
 
 
 
