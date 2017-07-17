@@ -8,7 +8,7 @@
 
 In real world we want our application to be best optimized. Our use case will define the need of pattern type. Nothing is straight forward when it comes to applying design patterns. In this post I will talk about - "Closure vs prototype based patterns", "Module revealing pattern", "Factory", "Singleton", and "Observer". 
 
-**Closure Based Patterns**
+**Creating class and objects with Closure Based Patterns**
 
 `var myClass = function (){ `
 
@@ -37,7 +37,7 @@ usage
 
 `console.log(myObject.getter());`
 
-**Same thing with prototype based pattern**
+**Creating class and objects with prototype based pattern**
 
 `var myClass = function (){`
 
@@ -62,11 +62,21 @@ Two important things to notice here
 1. In prtotype-based, it is not possible (not easy at least) to create private variables, that is very simple in closure-based one.
 2. When it comes to creating static methods (Objects) protoype-based is super easy as anything written in constructor prototype, will be shared by all of its objects and single refrence is passed, which is not easy in closure-based.
 
-
-
-
-
-
+**Inheritance with Closure Based Patterns**
+var baseClass = function (name) {
+    return {
+        greet: function () {
+            return name + ' says hi!';
+        }
+    };
+};
+var childClass = function (name, age) {
+	var age = age;
+    var parent = baseClass(name);
+    return {
+        greet: parent.greet
+    }
+};
 
 
 
