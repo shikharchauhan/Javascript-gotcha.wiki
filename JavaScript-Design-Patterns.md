@@ -39,22 +39,24 @@ usage
 
 **Same thing with prototype based pattern**
 
-var myClass = function (){
+`var myClass = function (){`
 
-	this.publicVar = "public";
+	`this.publicVar = "public";`
 
-}
+`}`
 
-myClass.prototype = {
-	setter:function (num){ publicVar = num; },
-	getter:function (){ return publicVar; }
-}
+`myClass.prototype = {`
+
+	`setter:function (num){ publicVar = num; },`
+	`getter:function (){ return publicVar; }`
+
+`}`
 
 usage
 
-myObject = new myClass();
+`myObject = new myClass();`
 
-console.log(myObject.getter());
+`console.log(myObject.getter());`
 
 
 
