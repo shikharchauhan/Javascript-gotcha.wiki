@@ -88,15 +88,51 @@ Two important things to notice here
 
 Usage
 
-var shikhar = new baseClass ('shikhar');
+`var shikhar = new baseClass ('shikhar');`
 
-var chauhan = new childClass ('chauhan', 34);
+`var chauhan = new childClass ('chauhan', 34);`
 
+`console.log(shikhar.greet()); // shikhar says hi!`
 
+`console.log(chauhan.greet()); // chauhan says hi!`
 
+**Inheritance with Prototype Based Patterns**
 
+`function baseClass(name) {`
 
+    `this.name = name;`
+	
+`}`
 
+`baseClass.prototype = {`
 
+    `constructor: baseClass,`
+	
+    `greet: function () {`
+        `return this.name + ' says hi!';`
+    `}`
+`};`
+
+`function childClass(name, age) {`
+
+    `baseClass.call(this, name); // call the super class constructor`
+	
+    `this.age = age;`
+	
+`}`
+
+`childClass.prototype = new baseClass(); // inherit the prototype`
+
+`childClass.prototype.constructor = childClass; // set our constructor`
+
+Usage
+
+`var shikhar = new baseClass ('shikhar');`
+
+`var chauhan = new childClass ('chauhan', 34);`
+
+`console.log(shikhar.greet()); // shikhar says hi!`
+
+`console.log(chauhan.greet()); // chauhan says hi!`
 
 
