@@ -72,6 +72,7 @@ var baseClass = function (name) {
     };
 	
 };
+
 var childClass = function (name, age) {
 
 	var age = age;
