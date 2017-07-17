@@ -60,7 +60,7 @@ usage
 
 Two important things to notice here
 1. In prtotype-based, it is not possible (not easy at least) to create private variables, that is very simple in closure-based one.
-2. When it comes to creating a static methods (Objects) protoype-based is super easy as anything written in costructer prototype will be shared by all of its objects and single refrence is passed, which is not easy in closure-based.
+2. When it comes to creating static methods (Objects) protoype-based is super easy as anything written in constructor prototype, will be shared by all of its objects and single refrence is passed, which is not easy in closure-based.
 
 
 
