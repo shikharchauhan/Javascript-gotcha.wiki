@@ -10,7 +10,9 @@ In real world we want our application to be best optimized. Our use case will de
 
 Closure Based Patterns
 
-var myClass = function (){ var privateVar = 5;
+var myClass = function (){ 
+
+var privateVar = 5;
 
 this.publicVar = "public";
 
